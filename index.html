@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Site oficial de Karina. Cantora e Produtora Musical de Sertanejo."
+    />
+    <meta name="theme-color" content="#12100e" />
+
+    <meta
+      property="og:title"
+      content="Karina — Cantora e Produtora | Site Oficial"
+    />
+    <meta
+      property="og:description"
+      content="A voz e a produção que estão marcando o novo sertanejo."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./img/Karina.jpeg" />
+
+    <title>Karina - Cantora e Produtora</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="/style.css" />
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+    <script src="https://unpkg.com/wavesurfer.js@7"></script>
+  </head>
+  <body>
+
+<!-- LOADER PREMIUM (Estilo Cinematográfico) -->
+
+    <div id="loader" class="loader">
+        <div class="loader-bg">
+            <div class="loader-particles"></div>
+        </div>
+        <div class="loader-content">
+            <div class="loader-logo-container">
+                <div class="loader-logo">
+                    <span class="loader-k">K</span>
+                    <span class="loader-arina">ARINA</span>
+                </div>
+                <div class="loader-tagline">Cantora & Produtora</div>
+            </div>
+            
+            <div class="loader-progress-container">
+                <div class="loader-progress-bar">
+                    <div class="loader-progress-fill"></div>
+                </div>
+                <div class="loader-percentage">0%</div>
+            </div>
+            
+            <div class="loader-features">
+                <div class="loader-feature">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                    <span>Música autoral</span>
+                </div>
+                <div class="loader-feature">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
+                    <span>Produção musical</span>
+                </div>
+                <div class="loader-feature">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 8-6 4 6 4V8Z"/><rect width="14" height="12" x="2" y="6" rx="2" ry="2"/></svg>
+                    <span>Shows ao vivo</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Textura de ruído cinematográfico -->
+    <div class="noise-overlay"></div>
+
+
+    <header class="header" id="header">
+      <div class="container header__container">
+        <a href="#hero" class="header__logo">KARINA</a>
+
+        <nav class="header__nav" id="desktop-nav">
+          <ul class="header__list">
+            <li><a href="#hero" class="header__link">Início</a></li>
+            <li><a href="#musicas" class="header__link">Músicas</a></li>
+            <li><a href="#sobre" class="header__link">Sobre</a></li>
+            <li><a href="#galeria" class="header__link">Galeria</a></li>
+            <li><a href="#agenda" class="header__link">Agenda</a></li>
+            <li><a href="#contato" class="header__link">Contato</a></li>
+          </ul>
+        </nav>
+
+        <button class="header__menu-btn" id="menu-btn" aria-label="Abrir menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <button
+        class="mobile-menu__close"
+        id="menu-close"
+        aria-label="Fechar menu"
+      >
+        <i data-lucide="x"></i>
+      </button>
+      <nav class="mobile-menu__nav">
+        <ul class="mobile-menu__list">
+          <li><a href="#hero" class="mobile-menu__link">Início</a></li>
+          <li><a href="#musicas" class="mobile-menu__link">Músicas</a></li>
+          <li><a href="#sobre" class="mobile-menu__link">Sobre</a></li>
+          <li><a href="#galeria" class="mobile-menu__link">Galeria</a></li>
+          <li><a href="#agenda" class="mobile-menu__link">Agenda</a></li>
+          <li><a href="#contato" class="mobile-menu__link">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero__bg">
+          <!-- IMAGEM UNIFICADA -->
+          <img
+            src="./img/Karina.jpeg"
+            alt="Karina no palco"
+            class="hero__image"
+            loading="eager"
+          />
+          <div class="hero__overlay"></div>
+        </div>
+        <div class="container hero__content">
+          <p class="hero__subtitle reveal-text">
+            Cantora • Produtora • Sertanejo
+          </p>
+          <h1 class="hero__title reveal-text">KARINA</h1>
+          <div class="hero__actions reveal-text">
+            <a href="#musicas" class="btn btn--primary"
+              >Ouça o Novo Lançamento</a
+            >
+            <a href="#agenda" class="btn btn--outline">Próximos Shows</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section musicas" id="musicas">
+        <div class="container">
+          <header class="section__header">
+            <span class="section__label reveal-up">Discografia</span>
+            <h2 class="section__title reveal-up">Minhas Músicas</h2>
+            <div class="section__divider reveal-up"></div>
+          </header>
+          <div class="musicas__list" id="musicas-list"></div>
+        </div>
+      </section>
+
+      <section class="section sobre" id="sobre">
+        <div class="container sobre__container">
+          <div class="sobre__image-wrapper reveal-up">
+            <!-- IMAGEM UNIFICADA -->
+            <img
+              src="./img/Karina.jpeg"
+              alt="Retrato artístico de Karina"
+              class="sobre__image"
+              loading="lazy"
+            />
+            <div class="sobre__image-accent"></div>
+          </div>
+          <div class="sobre__content">
+            <span class="section__label reveal-up">A Artista</span>
+            <h2 class="section__title reveal-up">Entre a Voz e a Produção</h2>
+            <p class="sobre__text reveal-up">
+              O sertanejo não é apenas um gênero, é a trilha sonora da vida
+              real. Como cantora e produtora, meu trabalho é construir pontes
+              entre a tradição do violão e a potência da produção moderna.
+            </p>
+            <blockquote class="sobre__quote reveal-up">
+              "Produzir minha própria música é garantir que cada detalhe, do
+              arranjo ao suspiro, conte a minha verdade."
+            </blockquote>
+            <div class="sobre__stats reveal-up">
+              <div class="stat">
+                <span class="stat__number">5+</span>
+                <span class="stat__label">Anos de Estrada</span>
+              </div>
+              <div class="stat">
+                <span class="stat__number">3</span>
+                <span class="stat__label">EPs Lançados</span>
+              </div>
+              <div class="stat">
+                <span class="stat__number">100+</span>
+                <span class="stat__label">Shows na Bagagem</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section galeria" id="galeria">
+        <div class="container">
+          <header class="section__header">
+            <span class="section__label reveal-up">Bastidores e Palco</span>
+            <h2 class="section__title reveal-up">Galeria</h2>
+            <div class="section__divider reveal-up"></div>
+          </header>
+          <div class="galeria__grid" id="galeria-grid"></div>
+        </div>
+      </section>
+
+      <section class="section agenda" id="agenda">
+        <div class="container">
+          <header class="section__header">
+            <span class="section__label reveal-up">Turnê 2024/2025</span>
+            <h2 class="section__title reveal-up">Próximos Shows</h2>
+            <div class="section__divider reveal-up"></div>
+          </header>
+          <div class="agenda__list" id="agenda-list"></div>
+        </div>
+      </section>
+
+      <section class="section redes" id="contato">
+        <div class="container">
+          <header class="section__header">
+            <span class="section__label reveal-up">Fique por dentro</span>
+            <h2 class="section__title reveal-up">Redes Sociais</h2>
+          </header>
+          <div class="redes__grid reveal-up">
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="rede__card"
+              aria-label="Instagram"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+              </svg>
+              <span>Instagram</span>
+            </a>
+            <a
+              href="https://youtube.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="rede__card"
+              aria-label="YouTube"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"
+                />
+                <path d="m10 15 5-3-5-3z" />
+              </svg>
+              <span>YouTube</span>
+            </a>
+            <a
+              href="https://spotify.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="rede__card"
+              aria-label="Spotify"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M9 18V5l12-2v13" />
+                <circle cx="6" cy="18" r="3" />
+                <circle cx="18" cy="16" r="3" />
+              </svg>
+              <span>Spotify</span>
+            </a>
+            <a
+              href="https://tiktok.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="rede__card"
+              aria-label="TikTok"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m22 8-6 4 6 4V8Z" />
+                <rect width="14" height="12" x="2" y="6" rx="2" ry="2" />
+              </svg>
+              <span>TikTok</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__container">
+        <div class="footer__brand">
+          <h3 class="footer__logo">KARINA</h3>
+          <p class="footer__tagline">Cantora • Produtora Musical</p>
+        </div>
+        <div class="footer__links">
+          <a
+            href="https://instagram.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram</a
+          >
+          <a
+            href="https://youtube.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            >YouTube</a
+          >
+          <a
+            href="https://spotify.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Spotify</a
+          >
+          <a
+            href="https://tiktok.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            >TikTok</a
+          >
+        </div>
+        <div class="footer__copyright">
+          <p>
+            &copy; <span id="year"></span> Karina. Todos os direitos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Visualização de imagem"
+    >
+      <button
+        class="lightbox__close"
+        id="lightbox-close"
+        aria-label="Fechar lightbox"
+      >
+        <i data-lucide="x"></i>
+      </button>
+      <button
+        class="lightbox__nav lightbox__prev"
+        id="lightbox-prev"
+        aria-label="Imagem anterior"
+      >
+        <i data-lucide="chevron-left"></i>
+      </button>
+      <div class="lightbox__content">
+        <img
+          src=""
+          alt="Imagem ampliada"
+          class="lightbox__image"
+          id="lightbox-image"
+        />
+        <div class="lightbox__counter" id="lightbox-counter">1 / 5</div>
+      </div>
+      <button
+        class="lightbox__nav lightbox__next"
+        id="lightbox-next"
+        aria-label="Próxima imagem"
+      >
+        <i data-lucide="chevron-right"></i>
+      </button>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

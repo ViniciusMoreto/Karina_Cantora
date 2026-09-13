@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Karina</title>
+    <link rel="stylesheet" href="admin-style.css">
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+    <!-- Tela de Login -->
+    <div id="login-screen" class="auth-screen">
+        <div class="auth-container">
+            <h1 class="auth-title">Painel Administrativo</h1>
+            <p class="auth-subtitle">Karina - Cantora & Produtora</p>
+            
+            <form id="login-form" class="auth-form">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required placeholder="admin@karina.com">
+                </div>
+                <div class="form-group">
+                    <label for="password">Senha</label>
+                    <input type="password" id="password" required placeholder="••••••••">
+                </div>
+                <button type="submit" class="btn-primary">Entrar</button>
+                <p id="login-error" class="error-message"></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Painel Admin -->
+    <div id="admin-panel" class="admin-panel" style="display: none;">
+        <header class="admin-header">
+            <h1>Painel Administrativo</h1>
+            <button id="logout-btn" class="btn-secondary">Sair</button>
+        </header>
+
+        <div class="admin-content">
+            <!-- Tabs -->
+            <nav class="admin-tabs">
+                <button class="tab-btn active" data-tab="eventos">Eventos</button>
+                <button class="tab-btn" data-tab="galeria">Galeria</button>
+                <button class="tab-btn" data-tab="musicas">Músicas</button>
+            </nav>
+
+            <!-- Tab: Eventos -->
+            <div id="eventos-tab" class="tab-content active">
+                <div class="tab-header">
+                    <h2>Gerenciar Eventos</h2>
+                    <button id="add-evento-btn" class="btn-primary">
+                        <i data-lucide="plus"></i> Novo Evento
+                    </button>
+                </div>
+                <div id="eventos-list" class="items-list"></div>
+            </div>
+
+            <!-- Tab: Galeria -->
+            <div id="galeria-tab" class="tab-content">
+                <div class="tab-header">
+                    <h2>Gerenciar Galeria</h2>
+                    <button id="add-media-btn" class="btn-primary">
+                        <i data-lucide="plus"></i> Adicionar Mídia
+                    </button>
+                </div>
+                <div id="galeria-list" class="items-list"></div>
+            </div>
+
+            <!-- Tab: Músicas -->
+            <div id="musicas-tab" class="tab-content">
+                <div class="tab-header">
+                    <h2>Gerenciar Músicas</h2>
+                    <button id="add-musica-btn" class="btn-primary">
+                        <i data-lucide="plus"></i> Nova Música
+                    </button>
+                </div>
+                <div id="musicas-list" class="items-list"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para adicionar/editar -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="firebase-config.js"></script>
+    <script src="admin-script.js"></script>
+</body>
+</html>
